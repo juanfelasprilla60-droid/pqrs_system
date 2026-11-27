@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+vendor/
+
+# Entorno y secretos
+.env
+.env.*
+
+# IDE / archivos temporales
+.vs/
+.idea/
+*.swp
+.DS_Store
+
+# Reportes generados
+newman-result.json
