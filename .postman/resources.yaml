@@ -1,0 +1,8 @@
+# Use this workspace to collaborate
+workspace:
+  id: cb3dc0d8-9111-43fc-9283-02d0aa34a5ac
+
+localResources:
+  collections:
+    - ../api-jwt-node/postman/JWT Tareas - Node.js + Express
+    - ../api-jwt-php/postman/JWT Tareas - PHP Nativo
