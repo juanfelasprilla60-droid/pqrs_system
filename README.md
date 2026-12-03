@@ -12,6 +12,8 @@ Ambas usan `data.json` como "base de datos" de tareas y las mismas credenciales 
 
 ## Documentación
 
+- `API.md` — contrato HTTP común de ambas implementaciones (login, CRUD y errores).
+- `VERIFICACION.md` — resultados de Newman (9 peticiones/11 aserciones en cada API).
 - `api-jwt-node/README.md` — instalación, endpoints, estructura del JWT y códigos de estado.
 - `api-jwt-php/README.md` y `GUIA-PASO-A-PASO.md` — guía detallada paso a paso.
 - `GUIA-INSTRUCTOR.md` — resumen de ejecución y verificación.
